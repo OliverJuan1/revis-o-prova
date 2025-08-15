@@ -1,0 +1,9 @@
+Back-end é a parte de um sistema que lida com a lógica de negócios, processamento de dados e comunicação com bancos de dados. Ele "faz o trabalho" por trás das cortinas, enquanto o front-end é a interface com o usuário.
+
+3 exemplos de tecnologias usadas para back-end:
+
+Node.js: Execução de JavaScript no servidor.
+
+Python (Django, Flask): Linguagem popular com frameworks para web.
+
+Java (Spring): Linguagem robusta com frameworks para sistemas complexos.
