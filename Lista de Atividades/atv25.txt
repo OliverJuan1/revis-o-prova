@@ -1,0 +1,25 @@
+25) Liste 4 métodos HTTP e explique resumidamente para que serve cada um.
+
+GET
+
+Serve para: Recuperar dados de um servidor.
+
+Exemplo: Usado para buscar informações de um site, como exibir uma lista de produtos ou o perfil de um usuário.
+
+POST
+
+Serve para: Enviar dados ao servidor, geralmente para criar um novo recurso.
+
+Exemplo: Enviar os dados de um formulário de cadastro para criar um novo usuário no banco de dados.
+
+PUT
+
+Serve para: Atualizar completamente um recurso existente no servidor.
+
+Exemplo: Substituir todas as informações de um produto com novos dados fornecidos.
+
+DELETE
+
+Serve para: Excluir um recurso do servidor.
+
+Exemplo: Remover um usuário ou uma postagem específica do sistema.

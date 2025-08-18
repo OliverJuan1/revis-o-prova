@@ -7,3 +7,6 @@ Node.js: Execução de JavaScript no servidor.
 Python (Django, Flask): Linguagem popular com frameworks para web.
 
 Java (Spring): Linguagem robusta com frameworks para sistemas complexos.
+
+
+

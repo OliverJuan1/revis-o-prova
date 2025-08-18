@@ -1,0 +1,13 @@
+24) Pesquise e liste 3 exemplos de funcionalidades de sistemas que dependem do back-end para funcionar.
+
+Autenticação de usuários (login e cadastro)
+
+O back-end é responsável por verificar credenciais (e.g., e-mail e senha), criar sessões ou tokens de autenticação e armazenar os dados de usuários com segurança no banco de dados.
+
+Armazenamento e recuperação de dados
+
+Quando um usuário envia ou solicita informações (como posts, produtos, mensagens, etc.), o back-end se comunica com o banco de dados para gravar ou recuperar esses dados e enviá-los ao front-end.
+
+Processamento de pagamentos
+
+Transações financeiras, como compras online, dependem do back-end para se comunicar com gateways de pagamento (como Stripe ou PayPal), validar informações e registrar a operação com segurança.

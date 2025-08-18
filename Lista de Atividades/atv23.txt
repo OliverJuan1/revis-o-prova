@@ -1,0 +1,11 @@
+ O que é o npm e qual a sua função?
+
+O npm (Node Package Manager) é o gerenciador de pacotes padrão para o Node.js. Ele é usado para instalar, gerenciar e compartilhar pacotes (módulos ou bibliotecas) JavaScript que facilitam o desenvolvimento de aplicações.
+
+Funções principais do npm:
+
+Instalação de pacotes: Permite adicionar bibliotecas externas ao seu projeto (por exemplo, npm install express para instalar o framework Express).
+
+Gerenciamento de dependências: Registra todas as bibliotecas usadas em um projeto no arquivo package.json, facilitando o controle e a reprodução do ambiente.
+
+Execução de scripts: Permite definir e executar scripts personalizados no package.json (como npm start, npm test, etc.).
